@@ -1,0 +1,8 @@
+{
+  "name": "Notes Hub",
+  "description": "Multi-subject notes repository for first-year ECE students at VNRVJIET.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
